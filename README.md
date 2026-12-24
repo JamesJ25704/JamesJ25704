@@ -1,16 +1,32 @@
-## Hi there 👋
+# Good morning, I'm JamesJ25704
 
-<!--
-**JamesJ25704/JamesJ25704** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · JavaScript & Node.js
 
-Here are some ideas to get you started:
+I'm a iOS developer. Runs on caffeine and curiosity. Writing from Durban South Africa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- TypeScript, React & Node.js
+- Java & Kotlin
+- Kotlin
+- TypeScript & React
+- OCaml
+
+## Beyond code
+
+- Into tennis
+- Weekends are for side projects and long walks
+
+## A few things about me
+
+- 🔭 Currently building a side project that keeps growing
+- 💬 Ask me about side projects
+- ⚡ Into self-hosting and film photography
+- 📍 Based in Durban South Africa
+
+## Right now
+
+- 📚 Learning TypeScript and R
+- 🧪 Exploring clean code
+
+_That's all for now — have a great day._
